@@ -39,19 +39,19 @@
 ---
 
 <h2 align="center">GitHub Analytics</h2>
-<table>
+<table align="center">
   <tr>
     <td>
       <p align="center">
         <a href="https://github.com/vgtharindu">
-          <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=vgtharindu&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+          <img height="180em" src="./profile/stats.svg" alt="GitHub Stats"/>
         </a>
       </p>
     </td>
     <td>
       <p align="center">
         <a href="https://github.com/vgtharindu">
-          <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=vgtharindu&layout=compact&langs_count=20&theme=algolia&size_weight=0.5&count_weight=0.5&count_private=true"/>
+          <img height="180em" src="./profile/top-langs.svg" alt="Top Languages"/>
         </a>
       </p>
     </td>
@@ -65,6 +65,7 @@
 <a href="https://www.linkedin.com/in/vgtharindu/" target="blank"><img align="center" src="https://github.com/tandpfun/skill-icons/blob/main/icons/LinkedIn.svg" alt="Tharindu Sampath" height="50" width="50" /></a>
 <a href="https://www.facebook.com/share/1CXtXgNnYd/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="Tharindu Sampath" height="50" width="50" /></a>
 <a href="https://www.instagram.com/vgthrindu?igsh=d2puZTRpOHJ1NTBu" target="blank"><img align="center" src="https://github.com/Scar1109/skill-icons/blob/main/icons/Instagram.svg" alt="Tharindu Sampath" height="50" width="50" /></a>
+</p>
 
 
 ---
@@ -92,6 +93,7 @@
   <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Docker.svg" alt="NextJS" width="50" height="50"/> </a>
   <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/Postman.svg" alt="NextJS" width="50" height="50"/> </a>
   <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://github.com/Scar1109/skill-icons/blob/main/icons/TailwindCSS-Dark.svg" alt="TailwindCSS" width="50" height="50"/> </a>
+</p>
   
   
  
