@@ -30,7 +30,7 @@
 ---
 
 ### 🛠️ Tech Stack & Tools
-- 🌐 HTML | CSS | JavaScript | PHP  
+- 🌐 React | Next | JavaScript | PHP  
 - ⚙️ C#.NET | Java | Python | MySQL  
 - 📱 **React.js | Node.js | Web App Development**  
 - 🎨 UI/UX with Figma / Canva  
